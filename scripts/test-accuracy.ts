@@ -93,7 +93,11 @@ async function main() {
     const buffer = await readFile(filePath);
 
     const formData = new FormData();
-    formData.append("image", new Blob([buffer], { type: mimeType }), file);
+    formData.append(
+      "image",
+      new Blob([new Uint8Array(buffer)], { type: mimeType }),
+      file,
+    );
 
     try {
       const response = await fetch(apiUrl, {
