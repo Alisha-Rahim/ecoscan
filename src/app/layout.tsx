@@ -3,12 +3,20 @@ import { BottomNav } from "@/components/BottomNav";
 import { Header } from "@/components/Header";
 import "./globals.css";
 
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  (process.env.VERCEL_URL
+    ? `https://${process.env.VERCEL_URL}`
+    : "http://localhost:3000");
+
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
-  ),
+  metadataBase: new URL(siteUrl),
   title: "EcoScan",
-  description: "EcoScan mobile-first web application",
+  description:
+    "EcoScan — AI-powered waste classification, disposal map, and recycling rewards.",
+  icons: {
+    icon: "/favicon.ico",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

@@ -27,7 +27,7 @@ const ALLOWED_MIME_TYPES = new Set([
   "image/webp",
 ]);
 
-const MAX_IMAGE_BYTES = 10 * 1024 * 1024; // 10 MB
+const MAX_IMAGE_BYTES = 4 * 1024 * 1024; // 4 MB (within Vercel's 4.5 MB request body limit)
 
 const JsonImageBodySchema = z.object({
   image: z.string().trim().min(1),
@@ -59,7 +59,7 @@ async function parseImageFromRequest(
     }
 
     if (file.size > MAX_IMAGE_BYTES) {
-      throw new Error("Image is too large. Please use a photo under 10 MB.");
+      throw new Error("Image is too large. Please use a photo under 4 MB.");
     }
 
     const arrayBuffer = await file.arrayBuffer();
@@ -97,7 +97,7 @@ async function parseImageFromRequest(
       throw new Error("The selected image is empty. Please try another photo.");
     }
     if (buffer.byteLength > MAX_IMAGE_BYTES) {
-      throw new Error("Image is too large. Please use a photo under 10 MB.");
+      throw new Error("Image is too large. Please use a photo under 4 MB.");
     }
 
     return { buffer, base64Data, mimeType };
