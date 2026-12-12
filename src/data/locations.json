@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Connaught Place Recycling Hub",
+    "type": "recycling center",
+    "latitude": 28.6315,
+    "longitude": 77.2167,
+    "accepted_categories": ["plastic", "paper", "metal", "glass"],
+    "opening_hours": "Mon-Sat 08:00-19:00",
+    "last_verified": "2026-12-01T00:00:00Z"
+  },
+  {
+    "name": "Lodhi Garden Compost Station",
+    "type": "compost point",
+    "latitude": 28.5931,
+    "longitude": 77.2197,
+    "accepted_categories": ["biodegradable"],
+    "opening_hours": "Daily 06:00-20:00",
+    "last_verified": "2026-12-01T00:00:00Z"
+  },
+  {
+    "name": "Nehru Place E-Waste Kiosk",
+    "type": "e-waste drop-off",
+    "latitude": 28.5494,
+    "longitude": 77.2517,
+    "accepted_categories": ["electronic"],
+    "opening_hours": "Mon-Sat 10:00-18:00",
+    "last_verified": "2026-12-01T00:00:00Z"
+  },
+  {
+    "name": "Okhla Hazardous Waste Facility",
+    "type": "hazardous waste facility",
+    "latitude": 28.5355,
+    "longitude": 77.2711,
+    "accepted_categories": ["hazardous", "electronic"],
+    "opening_hours": "Mon-Fri 09:00-17:00",
+    "last_verified": "2026-12-01T00:00:00Z"
+  },
+  {
+    "name": "Bandra West Recycling Point",
+    "type": "recycling center",
+    "latitude": 19.0596,
+    "longitude": 72.8295,
+    "accepted_categories": ["plastic", "paper", "metal", "glass"],
+    "opening_hours": "Daily 08:00-20:00",
+    "last_verified": "2026-12-01T00:00:00Z"
+  },
+  {
+    "name": "Powai Lake Compost Point",
+    "type": "compost point",
+    "latitude": 19.1268,
+    "longitude": 72.9056,
+    "accepted_categories": ["biodegradable"],
+    "opening_hours": "Daily 07:00-19:00",
+    "last_verified": "2026-12-01T00:00:00Z"
+  },
+  {
+    "name": "Andheri East E-Waste Drop-Off",
+    "type": "e-waste drop-off",
+    "latitude": 19.1136,
+    "longitude": 72.8697,
+    "accepted_categories": ["electronic"],
+    "opening_hours": "Mon-Sat 09:30-18:30",
+    "last_verified": "2026-12-01T00:00:00Z"
+  },
+  {
+    "name": "Indiranagar Dry Waste Center",
+    "type": "recycling center",
+    "latitude": 12.9784,
+    "longitude": 77.6408,
+    "accepted_categories": ["plastic", "paper", "metal", "glass"],
+    "opening_hours": "Mon-Sat 08:00-18:00",
+    "last_verified": "2026-12-01T00:00:00Z"
+  },
+  {
+    "name": "Koramangala Organics Compost Hub",
+    "type": "compost point",
+    "latitude": 12.9352,
+    "longitude": 77.6245,
+    "accepted_categories": ["biodegradable"],
+    "opening_hours": "Daily 07:00-20:00",
+    "last_verified": "2026-12-01T00:00:00Z"
+  },
+  {
+    "name": "Electronic City E-Waste Depot",
+    "type": "e-waste drop-off",
+    "latitude": 12.8452,
+    "longitude": 77.6602,
+    "accepted_categories": ["electronic", "hazardous"],
+    "opening_hours": "Mon-Fri 09:00-17:30",
+    "last_verified": "2026-12-01T00:00:00Z"
+  },
+  {
+    "name": "Banjara Hills Recycling Station",
+    "type": "recycling center",
+    "latitude": 17.4156,
+    "longitude": 78.4347,
+    "accepted_categories": ["plastic", "paper", "metal"],
+    "opening_hours": "Daily 08:00-20:00",
+    "last_verified": "2026-12-01T00:00:00Z"
+  },
+  {
+    "name": "HITEC City Tech E-Waste Drop",
+    "type": "e-waste drop-off",
+    "latitude": 17.4435,
+    "longitude": 78.3772,
+    "accepted_categories": ["electronic"],
+    "opening_hours": "Mon-Fri 09:00-18:00",
+    "last_verified": "2026-12-01T00:00:00Z"
+  },
+  {
+    "name": "T. Nagar Multi-Stream Bin",
+    "type": "general bin",
+    "latitude": 13.0418,
+    "longitude": 80.2341,
+    "accepted_categories": ["plastic", "paper", "metal"],
+    "opening_hours": "24/7",
+    "last_verified": "2026-12-01T00:00:00Z"
+  },
+  {
+    "name": "Adyar Eco Recycling Center",
+    "type": "recycling center",
+    "latitude": 13.0012,
+    "longitude": 80.2565,
+    "accepted_categories": ["plastic", "paper", "glass"],
+    "opening_hours": "Mon-Sat 08:00-18:00",
+    "last_verified": "2026-12-01T00:00:00Z"
+  },
+  {
+    "name": "Salt Lake Sector V E-Waste Point",
+    "type": "e-waste drop-off",
+    "latitude": 22.5797,
+    "longitude": 88.4317,
+    "accepted_categories": ["electronic"],
+    "opening_hours": "Mon-Fri 09:30-17:30",
+    "last_verified": "2026-12-01T00:00:00Z"
+  },
+  {
+    "name": "Park Street General Waste Point",
+    "type": "general bin",
+    "latitude": 22.5519,
+    "longitude": 88.3532,
+    "accepted_categories": ["plastic", "paper", "metal", "biodegradable"],
+    "opening_hours": "24/7",
+    "last_verified": "2026-12-01T00:00:00Z"
+  },
+  {
+    "name": "Koregaon Park Compost Point",
+    "type": "compost point",
+    "latitude": 18.5362,
+    "longitude": 73.894,
+    "accepted_categories": ["biodegradable"],
+    "opening_hours": "Daily 07:00-19:00",
+    "last_verified": "2026-12-01T00:00:00Z"
+  },
+  {
+    "name": "Shivajinagar Glass & Bottle Bank",
+    "type": "recycling center",
+    "latitude": 18.5308,
+    "longitude": 73.8475,
+    "accepted_categories": ["glass", "metal"],
+    "opening_hours": "24/7",
+    "last_verified": "2026-12-01T00:00:00Z"
+  },
+  {
+    "name": "Sabarmati Riverfront General Bin",
+    "type": "general bin",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "accepted_categories": ["plastic", "paper", "metal", "glass"],
+    "opening_hours": "24/7",
+    "last_verified": "2026-12-01T00:00:00Z"
+  },
+  {
+    "name": "Jaipur Industrial Hazmat Depot",
+    "type": "hazardous waste facility",
+    "latitude": 26.9124,
+    "longitude": 75.7873,
+    "accepted_categories": ["hazardous"],
+    "opening_hours": "Mon-Fri 09:00-16:00",
+    "last_verified": "2026-12-01T00:00:00Z"
+  }
+]
